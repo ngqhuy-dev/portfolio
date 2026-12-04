@@ -23,7 +23,7 @@ export const siteConfig = {
   },
   links: {
     github: 'https://github.com/ngqhuy-dev',
-    liveDemo: 'https://greenly-market.vercel.app',
+    liveDemo: 'https://greenly-market-git-staging-ngqhuy-dev.vercel.app',
   },
 } as const;
 
