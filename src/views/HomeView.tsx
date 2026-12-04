@@ -21,7 +21,7 @@ export function HomeView({ locale }: { locale: Locale }) {
     url: absoluteUrl(localizedPath(locale, '/')),
     email: siteConfig.email,
     address: { '@type': 'PostalAddress', addressLocality: 'Huế', addressCountry: 'VN' },
-    sameAs: [siteConfig.links.github, siteConfig.links.bitbucket],
+    sameAs: [siteConfig.links.github],
     knowsAbout,
   };
 

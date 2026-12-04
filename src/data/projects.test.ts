@@ -27,7 +27,7 @@ describe('hasPublicLink', () => {
 describe('projectInitials', () => {
   it('should take the first letter of the first two words, ignoring dashes', () => {
     expect(projectInitials('Event Flow — Event Management Platform')).toBe('EF');
-    expect(projectInitials('JinStore — Cross-platform')).toBe('JC');
+    expect(projectInitials('Greenly Market — Fresh Grocery')).toBe('GM');
   });
 
   it('should return an empty string when the title is empty', () => {

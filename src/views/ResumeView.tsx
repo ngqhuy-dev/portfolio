@@ -42,9 +42,9 @@ export function ResumeView({ locale }: { locale: Locale }) {
             </a>
           </p>
           <p>
-            <strong>Bitbucket:</strong>{' '}
-            <a href={siteConfig.links.bitbucket} target="_blank" rel="noopener noreferrer">
-              {t.bitbucketProject}
+            <strong>Demo:</strong>{' '}
+            <a href={siteConfig.links.liveDemo} target="_blank" rel="noopener noreferrer">
+              {t.liveDemoProject}
             </a>
           </p>
         </div>

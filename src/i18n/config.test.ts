@@ -24,7 +24,7 @@ describe('stripLocale', () => {
   });
 
   it('should round-trip with localizedPath', () => {
-    for (const path of ['/', '/about', '/portfolio/jinstore']) {
+    for (const path of ['/', '/about', '/portfolio/greenly-market']) {
       expect(stripLocale(localizedPath('vi', path))).toEqual({ locale: 'vi', path });
     }
   });
