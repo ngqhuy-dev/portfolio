@@ -86,7 +86,7 @@ export const vi: Dictionary = {
       {
         title: 'Fullstack & Thực tập',
         description:
-          'Platinum Technology (2025): mạng xã hội, vận hành, sự kiện, chat nội bộ. JinStore: React + Node.js + VNPay từ con số 0.',
+          'Platinum Technology (2025): mạng xã hội, vận hành, sự kiện, chat nội bộ. Greenly Market: Next.js + Prisma + PostgreSQL từ con số 0.',
       },
     ],
     projectsEyebrow: 'Dự án tiêu biểu',
@@ -158,7 +158,7 @@ export const vi: Dictionary = {
     contactTitle: 'Liên hệ',
     email: 'Email:',
     location: 'Địa điểm:',
-    bitbucketProject: 'Dự án JinStore',
+    liveDemoProject: 'Greenly Market',
     experienceTitle: 'Kinh nghiệm',
     educationTitle: 'Học vấn',
     skillsTitle: 'Kỹ năng',
@@ -169,8 +169,8 @@ export const vi: Dictionary = {
     channels: {
       email: 'Email',
       github: 'GitHub',
-      bitbucket: 'Bitbucket',
-      bitbucketValue: 'Workspace JinStore',
+      liveDemo: 'Bản demo',
+      liveDemoValue: 'Greenly Market',
       location: 'Địa điểm',
     },
   },

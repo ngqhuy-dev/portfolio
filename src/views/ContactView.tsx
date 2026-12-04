@@ -57,10 +57,10 @@ export function ContactView({ locale }: { locale: Locale }) {
       href: siteConfig.links.github,
     },
     {
-      label: t.channels.bitbucket,
-      value: t.channels.bitbucketValue,
-      icon: 'bb',
-      href: siteConfig.links.bitbucket,
+      label: t.channels.liveDemo,
+      value: t.channels.liveDemoValue,
+      icon: '↗',
+      href: siteConfig.links.liveDemo,
     },
     { label: t.channels.location, value: siteConfig.location, icon: '⊙' },
   ];

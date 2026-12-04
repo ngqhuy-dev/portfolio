@@ -230,42 +230,46 @@
   },
   {
     "id": 5,
-    "slug": "jinstore",
-    "title": "JinStore — Cross-platform Sales System",
+    "slug": "greenly-market",
+    "title": "Greenly Market — Fresh Grocery E-commerce",
     "category": "fullstack",
-    "date": "02/2025",
+    "date": "11/2026",
     "technologies": [
-      "React JS",
-      "React Native",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "WebSocket",
-      "VNPay",
-      "Cloudinary"
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Prisma",
+      "PostgreSQL",
+      "Better Auth",
+      "Vitest",
+      "Playwright"
     ],
     "summary": {
-      "en": "Personal fullstack commerce system with web and mobile apps. Google login, OTP, VNPay payment, Cloudinary storage, and WebSocket realtime updates.",
-      "vi": "Hệ thống thương mại fullstack cá nhân gồm web và mobile. Đăng nhập Google, OTP, thanh toán VNPay, lưu trữ Cloudinary và cập nhật realtime qua WebSocket."
+      "en": "Personal fullstack e-commerce site for same-day fresh grocery delivery in Da Nang. Storefront, checkout with delivery slots, admin, seller and driver portals, plus a REST API for a future mobile app.",
+      "vi": "Website thương mại điện tử fullstack cá nhân bán thực phẩm tươi, giao trong ngày ở Đà Nẵng. Storefront, checkout theo khung giờ giao, admin, kênh người bán và tài xế, cùng REST API cho app mobile sau này."
     },
-    "accent": "#ca8a04",
+    "accent": "#15803d",
     "images": [],
-    "github": "https://bitbucket.org/crossplatformdev/workspace/projects/EJ",
-    "live": "#",
+    "github": "#",
+    "live": "https://greenly-market.vercel.app",
     "content": {
       "en": [
-        "Personal project started 02/2025, ongoing.",
-        "Built web frontend (React JS + SCSS), mobile app (React Native), and REST API backend (Node.js + Express + MongoDB) from scratch.",
-        "Integrated Google OAuth login, OTP account verification, VNPay payment gateway, and Cloudinary for image storage.",
-        "State management: Redux Toolkit on mobile, Zustand on web. Realtime order updates via WebSocket.",
-        "Bitbucket workspace: bitbucket.org/crossplatformdev/workspace/projects/EJ"
+        "Personal project started 11/2026, ongoing.",
+        "Built with Next.js 16 (App Router), TypeScript, Tailwind CSS, Prisma 7 + PostgreSQL (Neon), deployed on Vercel.",
+        "Commerce flows: catalog search and filters, cart and wishlist, coupons, delivery zones and time slots, checkout with COD and an online payment adapter, order tracking.",
+        "Accounts: Better Auth with custom phone OTP (hashed codes, cooldown, lockout), rate limiting, and 2FA for admin staff.",
+        "Operations: role-based admin, seller portal with commission payouts, driver dispatch, wallet and cashback, product reviews, reports, and CSV inventory import.",
+        "Quality: ~975 unit and ~270 integration tests (Vitest), Playwright e2e on desktop and mobile, GitHub Actions CI, Sentry, and CSP/HSTS security headers.",
+        "Versioned REST API (/api/v1) with bearer auth, ready for a Flutter mobile app in phase 2. Repository is private."
       ],
       "vi": [
-        "Dự án cá nhân bắt đầu từ 02/2025, đang tiếp tục phát triển.",
-        "Tự xây dựng từ đầu web frontend (React JS + SCSS), ứng dụng mobile (React Native) và REST API backend (Node.js + Express + MongoDB).",
-        "Tích hợp đăng nhập Google OAuth, xác minh tài khoản bằng OTP, cổng thanh toán VNPay và Cloudinary để lưu trữ ảnh.",
-        "Quản lý state: Redux Toolkit trên mobile, Zustand trên web. Cập nhật đơn hàng realtime qua WebSocket.",
-        "Bitbucket workspace: bitbucket.org/crossplatformdev/workspace/projects/EJ"
+        "Dự án cá nhân bắt đầu từ 11/2026, đang tiếp tục phát triển.",
+        "Xây dựng với Next.js 16 (App Router), TypeScript, Tailwind CSS, Prisma 7 + PostgreSQL (Neon), deploy trên Vercel.",
+        "Luồng thương mại: tìm kiếm và lọc catalog, giỏ hàng và wishlist, coupon, vùng giao và khung giờ giao, checkout COD và adapter thanh toán online, theo dõi đơn.",
+        "Tài khoản: Better Auth kèm OTP điện thoại tự viết (lưu mã dạng hash, giới hạn gửi lại, khóa khi sai nhiều), rate limit và 2FA cho nhân viên quản trị.",
+        "Vận hành: admin phân quyền theo vai trò, kênh người bán kèm hoa hồng và bảng kê payout, điều phối tài xế, ví và cashback, đánh giá sản phẩm, báo cáo, nhập tồn kho bằng CSV.",
+        "Chất lượng: ~975 unit test và ~270 integration test (Vitest), e2e Playwright trên desktop và mobile, CI GitHub Actions, Sentry, header bảo mật CSP/HSTS.",
+        "REST API có version (/api/v1) với bearer token, sẵn sàng cho app Flutter ở phase 2. Repository private."
       ]
     }
   }

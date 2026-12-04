@@ -80,29 +80,29 @@ export const experiences: Experience[] = [
     ],
   },
   {
-    period: { en: '02/2025 – present', vi: '02/2025 – hiện tại' },
+    period: { en: '11/2026 – present', vi: '11/2026 – hiện tại' },
     organization: { en: 'Personal project', vi: 'Dự án cá nhân' },
     role: {
-      en: 'JinStore — Cross-platform Sales System',
-      vi: 'JinStore — Hệ thống bán hàng đa nền tảng',
+      en: 'Greenly Market — Fresh Grocery E-commerce',
+      vi: 'Greenly Market — Thương mại điện tử thực phẩm tươi',
     },
     highlights: [
       {
         text: {
-          en: 'Built web and mobile commerce flows end-to-end with React, React Native, Node.js, Express, and MongoDB.',
-          vi: 'Xây dựng trọn vẹn luồng thương mại web và mobile với React, React Native, Node.js, Express và MongoDB.',
+          en: 'Built a same-day grocery delivery site end-to-end with Next.js 16, TypeScript, Prisma, and PostgreSQL, deployed on Vercel.',
+          vi: 'Xây dựng trọn vẹn website giao thực phẩm trong ngày với Next.js 16, TypeScript, Prisma và PostgreSQL, deploy trên Vercel.',
         },
       },
       {
         text: {
-          en: 'Integrated Google login, OTP verification, VNPay payment gateway, Cloudinary image storage, and WebSocket for realtime updates.',
-          vi: 'Tích hợp đăng nhập Google, xác minh OTP, cổng thanh toán VNPay, lưu trữ ảnh Cloudinary và WebSocket cho cập nhật realtime.',
+          en: 'Implemented checkout with delivery slots, coupons, COD and online payment, phone OTP, role-based admin, seller and driver portals.',
+          vi: 'Phát triển checkout theo khung giờ giao, coupon, COD và thanh toán online, OTP điện thoại, admin phân quyền, kênh người bán và tài xế.',
         },
       },
       {
         text: {
-          en: 'State managed with Redux Toolkit (mobile) and Zustand (web).',
-          vi: 'Quản lý state bằng Redux Toolkit (mobile) và Zustand (web).',
+          en: 'Covered with ~975 unit and ~270 integration tests (Vitest) plus Playwright e2e in GitHub Actions CI.',
+          vi: 'Bao phủ bằng ~975 unit test, ~270 integration test (Vitest) và e2e Playwright trong CI GitHub Actions.',
         },
       },
     ],

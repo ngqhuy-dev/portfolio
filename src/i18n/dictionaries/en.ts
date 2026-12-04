@@ -85,7 +85,7 @@ export const en = {
       {
         title: 'Fullstack & Internship',
         description:
-          'Platinum Technology (2025): social, ops, events, internal chat. JinStore: React + Node.js + VNPay from scratch.',
+          'Platinum Technology (2025): social, ops, events, internal chat. Greenly Market: Next.js + Prisma + PostgreSQL from scratch.',
       },
     ],
     projectsEyebrow: 'Selected work',
@@ -160,7 +160,7 @@ export const en = {
     contactTitle: 'Contact',
     email: 'Email:',
     location: 'Location:',
-    bitbucketProject: 'JinStore project',
+    liveDemoProject: 'Greenly Market',
     experienceTitle: 'Experience',
     educationTitle: 'Education',
     skillsTitle: 'Skills',
@@ -171,8 +171,8 @@ export const en = {
     channels: {
       email: 'Email',
       github: 'GitHub',
-      bitbucket: 'Bitbucket',
-      bitbucketValue: 'JinStore workspace',
+      liveDemo: 'Live demo',
+      liveDemoValue: 'Greenly Market',
       location: 'Location',
     },
   },
